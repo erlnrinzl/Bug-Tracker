@@ -1,0 +1,43 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders/files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# .NET backend
+backend/bin/
+backend/obj/
+**/bin/
+**/obj/
+
+# Angular frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# Temporary files
+*.tmp
+*.temp
